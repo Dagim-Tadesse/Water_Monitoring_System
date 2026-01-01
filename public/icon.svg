@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Water Monitoring">
+  <defs>
+    <linearGradient id="g" x1="30%" y1="10%" x2="70%" y2="90%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect x="10" y="10" width="160" height="160" rx="34" fill="#f8fafc" stroke="#0ea5e9" stroke-width="4" />
+  <g filter="url(#shadow)">
+    <path
+      d="M90 32c3 8 26 36 32 51 3 8 4 14 4 20 0 22-16 39-36 39s-36-17-36-39c0-6 1-12 4-20 6-15 29-43 32-51Z"
+      fill="url(#g)"
+    />
+    <path
+      d="M110 98c0 11-9 20-20 20-4 0-7-1-10-3a2 2 0 1 1 2-3c2 1 5 2 8 2 9 0 16-7 16-16a16 16 0 0 0-8-14 2 2 0 1 1 2-3c6 3 10 9 10 15Z"
+      fill="#e0f2fe"
+      opacity="0.8"
+    />
+  </g>
+</svg>
